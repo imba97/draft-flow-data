@@ -1,0 +1,12 @@
+{
+  "id": "DF-001",
+  "topicId": "TP-001",
+  "title": "博客站内引用只写文章 ID",
+  "project": "markdown-it-extra-link",
+  "angle": "博客里的内部链接写死后容易失效，改用 markdown-it 插件自动解析文章信息，省去逐篇维护链接。",
+  "draftedAt": "2026-12-21",
+  "links": [
+    "https://imba97.com/post/815",
+    "https://github.com/imba97/markdown-it-extra-link"
+  ]
+}

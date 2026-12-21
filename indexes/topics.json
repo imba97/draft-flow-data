@@ -2,8 +2,10 @@
   {
     "id": "TP-001",
     "title": "让 Markdown 内链自动补全文章信息",
-    "status": "pending",
-    "articles": []
+    "status": "used",
+    "articles": [
+      "DF-001"
+    ]
   },
   {
     "id": "TP-002",
