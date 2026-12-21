@@ -4,8 +4,13 @@
 
 [提交灵感](https://github.com/imba97/draft-flow-data/issues/new) · [全部选题](indexes/topics.json) · [文章索引](indexes/articles.json)
 
-## 待选题（4）
+## 待选题（9）
 
+- [TP-010 一个请求封装如何跨 TS 与 C# 复用](topics/TP-010.md)
+- [TP-009 Dockerfile 里的 node 到底何时执行](topics/TP-009.md)
+- [TP-008 Bitwarden 网页能登客户端却全失败](topics/TP-008.md)
+- [TP-007 打印队列为何比友商大 100 倍](topics/TP-007.md)
+- [TP-006 iPhone 音频预加载为何卡在 0%](topics/TP-006.md)
 - [TP-005 NuxtHub 部署后环境变量去哪了](topics/TP-005.md)
 - [TP-004 免安装脚本为何仍被全局插件卡住](topics/TP-004.md)
 - [TP-003 四年前的插件值得重构吗](topics/TP-003.md)
