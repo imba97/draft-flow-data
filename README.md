@@ -4,8 +4,13 @@
 
 [提交灵感](https://github.com/imba97/draft-flow-data/issues/new) · [全部选题](indexes/topics.json) · [文章索引](indexes/articles.json)
 
-## 待选题（9）
+## 待选题（14）
 
+- [TP-015 Vue 加 TypeScript 的浏览器插件怎么打包](topics/TP-015.md)
+- [TP-014 浏览器插件为何抓不到动态生成的元素](topics/TP-014.md)
+- [TP-013 Unity 自动补全为何越新建项目越失效](topics/TP-013.md)
+- [TP-012 Unity 项目为何在 VSCode 里加载失败](topics/TP-012.md)
+- [TP-011 Electron 开发能跑，打包后图片去哪了](topics/TP-011.md)
 - [TP-010 一个请求封装如何跨 TS 与 C# 复用](topics/TP-010.md)
 - [TP-009 Dockerfile 里的 node 到底何时执行](topics/TP-009.md)
 - [TP-008 Bitwarden 网页能登客户端却全失败](topics/TP-008.md)
