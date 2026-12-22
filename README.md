@@ -4,8 +4,13 @@
 
 [提交灵感](https://github.com/imba97/draft-flow-data/issues/new) · [全部选题](indexes/topics.json) · [文章索引](indexes/articles.json)
 
-## 待选题（13）
+## 待选题（18）
 
+- [TP-020 一个音乐客户端如何兼容两套自建协议](topics/TP-020.md)
+- [TP-019 AI 指屏幕时为何还需要一层标注](topics/TP-019.md)
+- [TP-018 构建版本信息怎样自动进入应用](topics/TP-018.md)
+- [TP-017 Rust 插件为何要等到运行时再加载](topics/TP-017.md)
+- [TP-016 中文全文搜索为何先做双字切分](topics/TP-016.md)
 - [TP-015 Vue 加 TypeScript 的浏览器插件怎么打包](topics/TP-015.md)
 - [TP-014 浏览器插件为何抓不到动态生成的元素](topics/TP-014.md)
 - [TP-013 Unity 自动补全为何越新建项目越失效](topics/TP-013.md)
