@@ -10,5 +10,21 @@
       "https://imba97.com/post/815",
       "https://github.com/imba97/markdown-it-extra-link"
     ]
+  },
+  {
+    "id": "DF-002",
+    "topicId": "TP-002",
+    "title": "字体子集化自动扫描源码字符",
+    "project": "charbi-font",
+    "summary": "用 charbi 扫描源码生成字体子集，多个字重共用字符集，再按版本构建并上传到 COS",
+    "highlights": [
+      "子集字体构建流程"
+    ],
+    "angle": "中文字体子集化为什么不能只做一次，以及 charbi-font 如何应对多字重和文稿变化",
+    "draftedAt": "2026-12-22",
+    "links": [
+      "https://imba97.com/post/813",
+      "https://github.com/imba97/charbi-font"
+    ]
   }
 ]

@@ -10,8 +10,10 @@
   {
     "id": "TP-002",
     "title": "中文字体子集化不能只做一次",
-    "status": "pending",
-    "articles": []
+    "status": "used",
+    "articles": [
+      "DF-002"
+    ]
   },
   {
     "id": "TP-003",
