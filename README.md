@@ -4,8 +4,13 @@
 
 [提交灵感](https://github.com/imba97/draft-flow-data/issues/new) · [全部选题](indexes/topics.json) · [文章索引](indexes/articles.json)
 
-## 待选题（18）
+## 待选题（23）
 
+- [TP-025 把命令行查询封装成服务难在哪里](topics/TP-025.md)
+- [TP-024 无限路由历史如何不被页面栈撑爆](topics/TP-024.md)
+- [TP-023 配色生成器怎样兼顾相邻差异与稳定哈希](topics/TP-023.md)
+- [TP-022 跨进程文件状态为何需要响应式上下文](topics/TP-022.md)
+- [TP-021 Cargo 工作区发布顺序如何自动计算](topics/TP-021.md)
 - [TP-020 一个音乐客户端如何兼容两套自建协议](topics/TP-020.md)
 - [TP-019 AI 指屏幕时为何还需要一层标注](topics/TP-019.md)
 - [TP-018 构建版本信息怎样自动进入应用](topics/TP-018.md)
