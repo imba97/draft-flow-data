@@ -4,8 +4,9 @@
 
 [提交灵感](https://github.com/imba97/draft-flow-data/issues/new) · [全部选题](indexes/topics.json) · [文章索引](indexes/articles.json)
 
-## 待选题（23）
+## 待选题（24）
 
+- [TP-026 博客为何从 Hexo 迁到 Vite SSG](topics/TP-026.md)
 - [TP-025 把命令行查询封装成服务难在哪里](topics/TP-025.md)
 - [TP-024 无限路由历史如何不被页面栈撑爆](topics/TP-024.md)
 - [TP-023 配色生成器怎样兼顾相邻差异与稳定哈希](topics/TP-023.md)
