@@ -4,8 +4,13 @@
 
 [提交灵感](https://github.com/imba97/draft-flow-data/issues/new) · [全部选题](indexes/topics.json) · [文章索引](indexes/articles.json)
 
-## 待选题（24）
+## 待选题（29）
 
+- [TP-031 给第三方 SDK 加类型层为何还要带本地模拟](topics/TP-031.md)
+- [TP-030 局域网设备互控怎样划清插件权限](topics/TP-030.md)
+- [TP-029 邮件长连接为什么还要套一层本地中继](topics/TP-029.md)
+- [TP-028 不复制私钥也能远程使用 Git](topics/TP-028.md)
+- [TP-027 DNS 记录为什么需要明确归属](topics/TP-027.md)
 - [TP-026 博客为何从 Hexo 迁到 Vite SSG](topics/TP-026.md)
 - [TP-025 把命令行查询封装成服务难在哪里](topics/TP-025.md)
 - [TP-024 无限路由历史如何不被页面栈撑爆](topics/TP-024.md)
