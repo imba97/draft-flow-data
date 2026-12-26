@@ -4,7 +4,7 @@
 
 [提交灵感](https://github.com/imba97/draft-flow-data/issues/new) · [全部选题](indexes/topics.json) · [文章索引](indexes/articles.json)
 
-## 待选题（29）
+## 待选题（28）
 
 - [TP-031 给第三方 SDK 加类型层为何还要带本地模拟](topics/TP-031.md)
 - [TP-030 局域网设备互控怎样划清插件权限](topics/TP-030.md)
@@ -34,7 +34,6 @@
 - [TP-006 iPhone 音频预加载为何卡在 0%](topics/TP-006.md)
 - [TP-005 NuxtHub 部署后环境变量去哪了](topics/TP-005.md)
 - [TP-004 免安装脚本为何仍被全局插件卡住](topics/TP-004.md)
-- [TP-003 四年前的插件值得重构吗](topics/TP-003.md)
 
 ## 最近入稿（共 2 篇）
 
