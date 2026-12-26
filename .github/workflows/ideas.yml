@@ -1,0 +1,41 @@
+name: 收录作者灵感
+on:
+  issues:
+    types: [opened, edited, reopened]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  collect:
+    if: >-
+      github.repository == 'imba97/draft-flow-data' &&
+      github.ref == 'refs/heads/main' && github.actor == 'imba97' &&
+      (github.event_name == 'workflow_dispatch' ||
+       (github.event.issue.user.id == 10150208 && github.event.issue.user.login == 'imba97'))
+    concurrency:
+      group: draft-flow-ideas
+      cancel-in-progress: false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          repository: imba97/draft-flow
+          ref: aa05dd1ef8324a4a799902ce481ac79c6fe15f42
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: 26
+          package-manager-cache: false
+      - name: 安装生产依赖
+        run: |
+          npm install -g pnpm@12.30.1
+          pnpm install --frozen-lockfile --prod --ignore-scripts
+      - name: 收录并核对回执
+        env:
+          DRAFT_MODE: issues
+          DRAFT_FLOW_DATA_TOKEN: ${{ github.token }}
+        run: node scripts/job.ts prepare
