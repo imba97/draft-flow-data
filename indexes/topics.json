@@ -192,7 +192,9 @@
   {
     "id": "TP-032",
     "title": "一个随时启动的日志收集工具",
-    "status": "pending",
-    "articles": []
+    "status": "used",
+    "articles": [
+      "DF-003"
+    ]
   }
 ]

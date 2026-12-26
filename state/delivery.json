@@ -200,30 +200,14 @@
   },
   "failures": 0,
   "paused": false,
-  "lastRun": "50941374282",
-  "pending": {
-    "article": {
-      "id": "DF-003",
-      "topicId": "TP-032",
-      "title": "把多端排查日志收进同一个面板",
-      "project": "flash-debug",
-      "summary": "运行 npx flash-debug，把 HTTP、ADB 和 HDC 日志汇入同一个实时面板，也可把临时公网地址发给同事查看",
-      "highlights": [
-        "日志从上报到面板"
-      ],
-      "angle": "排查问题时既怕日志上报太少，又不想让所有繁杂日志都进入付费平台，flash-debug 用一条命令启动本地日志面板来接收这些日志。",
-      "draftedAt": "2026-12-26",
-      "links": [
-        "https://imba97.com/post/821",
-        "https://github.com/flash-debug-js/flash-debug"
-      ]
-    },
-    "run": "51900681997",
-    "sha": "fe592e5ea670c5b6c2d991d7e9397088e543299d",
-    "mediaVerified": true,
-    "signature": "fb6127c8d570613a9bcb13310f958cb027634aaa394463af8d82efdaf47d55db"
-  },
+  "lastRun": "51900681997",
   "recentReleases": [
+    {
+      "tag_name": "article-2026-12-26-df-003",
+      "target_commitish": "fe592e5ea670c5b6c2d991d7e9397088e543299d",
+      "name": "2026-12-26 《把多端排查日志收进同一个面板》",
+      "body": "<!-- draft-flow DF-003 51900681997 -->\n\n## 《把多端排查日志收进同一个面板》\n\n已写入微信公众号草稿箱，未发布。请登录[公众号后台](https://mp.weixin.qq.com/)按标题查找。\n\n[DF-003 · 文章台账](https://github.com/imba97/draft-flow-data/blob/main/articles/DF-003.json) · [TP-032 · 选题](https://github.com/imba97/draft-flow-data/blob/main/topics/TP-032.md) · [Actions 运行记录](https://github.com/imba97/draft-flow/actions/runs/51900681997) · [代码版本](https://github.com/imba97/draft-flow/commit/fe592e5ea670c5b6c2d991d7e9397088e543299d)\n\n- **入稿日期** 2026-12-26\n- **项目或主题** flash-debug\n- **写作角度** 排查问题时既怕日志上报太少，又不想让所有繁杂日志都进入付费平台，flash-debug 用一条命令启动本地日志面板来接收这些日志。\n\n## 创作记录\n\n- **摘要** 运行 npx flash-debug，把 HTTP、ADB 和 HDC 日志汇入同一个实时面板，也可把临时公网地址发给同事查看\n- **选题理由** 候选同时有作者博客中的真实取舍和对应仓库，摘要已交代支付、订单日志与繁杂全面日志的分流思路，能用具体场景讲清工具用途；现有历史只涉及字体子集化和博客链接插件，没有重复。\n- **正文** 约 1540 字 · 软件介绍\n- **配图** 封面 1 张 · 原文配图 1 张 · 技术图 1 张\n- **文本模型** MiniMax-M4\n- **创作与审核** 31 次模型调用 · 约 323 秒\n- **已统计 Token** 输入 199035 · 输出 25700\n\n## AI 审核\n\n| 轮次 | 阻断 | 修订 | 建议 | 结果 |\n| --- | ---: | ---: | ---: | --- |\n| 第 1 轮 | 2 | 5 | 0 | 退回 |\n| 第 2 轮 | 0 | 0 | 0 | 通过 |\n\n## 万事屋圆桌\n\n![万事屋圆桌](https://raw.githubusercontent.com/cikit-js/ci-kit/main/.github/assets/yorozuya-roundtable.png)\n\n### 素材吐槽 · 10 条发言\n\n- **坂田银时** 九成日志没用还怕少埋，付费平台成了垃圾桶？\n- **志村新八** 九成没用还怕少埋，这不先堆垃圾再找线索吗？\n- **神乐** 怕少埋又嫌贵，干脆让日志先在本地排队挨骂阿鲁。\n- **坂田银时** 本地面板是省钱了，机器一关日志也跟着跑路吧？\n- **志村新八** 一条命令开面板很轻巧，可日志不会自己变重要。\n- **神乐** 本地面板是省钱了，可排查时谁替我翻这堆电子剩饭？\n- **坂田银时** 省下的钱，别最后全拿去买找回日志的糖。\n- **志村新八** 所以这不是少埋，是把垃圾先藏到自家硬盘里吧？\n- **坂田银时** 硬盘也不是慈善堂，满了照样把万事屋的门堵死。\n- **志村新八** 命令启动是方便，可排查的人还得先找那台机器吧？\n\n### 成稿吐槽 · 10 条发言\n\n- **坂田银时** 一边说九成没用，一边又怕漏，纯属自找麻烦。\n- **神乐** 所以把废话另开一桌，贵的饭留给真会饿的时候吃。\n- **志村新八** 先等等，九成不是统计，是作者被日志折磨的怨气吧。\n- **坂田银时** 九成没用还怕漏那一成，这不就是给日志交保护费吗。\n- **志村新八** 保护费交完只留五千条，服务一停还当场失忆。\n- **神乐** 嘴上嫌九成没用，真断链时一条都像救命饭。\n- **志村新八** 临时公网地址说发就发，日志隐私也一起出差了？\n- **神乐** 临时公网链接直接发同事，这是端着日志饭盆上街啊。\n- **志村新八** 这链接叫临时公网，不等于日志可以临时裸奔啊。\n- **志村新八** 临时链接发给同事前，面板有没有鉴权总得交代吧。\n\n## 本文引用的公开资料\n\n- [一个随时启动的日志收集工具](https://imba97.com/post/821) · 2026-11-25\n- [flash-debug-js/flash-debug README](https://github.com/flash-debug-js/flash-debug)"
+    },
     {
       "tag_name": "article-2026-12-22-df-002",
       "target_commitish": "fc555976a43f16a3063eba227782b007650c011b",
