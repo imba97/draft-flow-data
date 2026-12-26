@@ -24,7 +24,7 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           repository: imba97/draft-flow
-          ref: aa05dd1ef8324a4a799902ce481ac79c6fe15f42
+          ref: 7572643f0998316a45db43fe7fbbfcd644849c83
           persist-credentials: false
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
         with:
