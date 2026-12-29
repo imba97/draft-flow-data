@@ -31,5 +31,22 @@
   "topicFloor": 32,
   "failures": 0,
   "paused": false,
-  "lastRun": "51900681997"
+  "lastRun": "51900681997",
+  "pending": {
+    "article": {
+      "id": "DF-004",
+      "title": "Offer Hunter 按简历和 JD 写招呼语",
+      "project": "offer-hunter",
+      "angle": "找工作时逐条看 JD、再用固定常用语打招呼，为什么既费时间又很难让对方看到自己的匹配点",
+      "draftedAt": "2026-12-29",
+      "sources": [
+        "6ba43734e731dc8a0fee601889b8d72262480df1177264e89b8b62452b9956b7",
+        "15a8c1191ca82a8dce45ae8cfd01e4cff70918aff484c30b01ec1bbc9f1d4e69"
+      ]
+    },
+    "run": "52422771638",
+    "sha": "ff916cb9b25e06c5883fd9e6f74b306080027236",
+    "mediaVerified": true,
+    "signature": "b3917264293b17a2f12903ab5677a279b4d648792a938072b966a01c29340694"
+  }
 }
