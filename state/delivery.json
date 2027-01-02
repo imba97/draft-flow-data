@@ -40,5 +40,21 @@
   "topicFloor": 32,
   "failures": 0,
   "paused": false,
-  "lastRun": "52422771638"
+  "lastRun": "52422771638",
+  "pending": {
+    "article": {
+      "id": "DF-005",
+      "title": "远程 Linux 开发不用复制私钥",
+      "project": "hobo",
+      "angle": "在远程 Linux 上开发时，不用把私钥复制过去，也能让 Git 和本地连接照常可用",
+      "draftedAt": "2027-01-02",
+      "sources": [
+        "88ecf7ed3b13c5713cb67608f891040bd8b1a8f9ba8ebfefeab675acad67e85f"
+      ]
+    },
+    "run": "53226963088",
+    "sha": "ff916cb9b25e06c5883fd9e6f74b306080027236",
+    "mediaVerified": true,
+    "signature": "9fee256a800e5b5c23fdd7edaa8125252531185f3eb95e15a36e27dca233ecbf"
+  }
 }
